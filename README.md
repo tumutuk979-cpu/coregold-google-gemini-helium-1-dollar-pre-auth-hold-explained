@@ -41,3 +41,5 @@
 ### 🚀 立即注册充值 CoreGold，用预留缓冲的美区卡稳稳玩转 Gemini Helium
 
 👉 **[点击前往 CoreGold 官方网站注册开卡](https://app.coregold.io/signup?invite_code=ADvlj9b)**
+<img width="1983" height="793" alt="1" src="https://github.com/user-attachments/assets/51bb2f37-9dc9-4b28-bcba-c9ed126e5e21" />
+
